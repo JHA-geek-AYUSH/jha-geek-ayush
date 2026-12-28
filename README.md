@@ -10,9 +10,6 @@
 <p><img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="380px" alt="JH@⌣@YUSH" /></p>
 <br>
 
-
-- 🌱 I’m currently learning about Data Structures and Algorithms
-
 - 📧 Reach me at **ayushrajonline7@gmail.com** 
 
 - 💬 Ask me about **Frontend-Development**, **JavaScript**, **scripting** and **Backend-Development**
